@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- core CSS -->
+
+    <link href="../css/animate.min.css" rel="stylesheet">
+    <link href="../css/main.css" rel="stylesheet">
+    <!-- Latest compiled and minified CSS -->
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://pro.fontawesome.com/releases/v5.10.0/css/all.css"
+        integrity="sha384-AYmEC3Yw5cVb3ZcuHtOA93w35dYTsvhLPVnYs9eStHfGJvOvKxVfELGroGkvsg+p" crossorigin="anonymous" />
+    <title>ICEBTS Conference 2021 | Scopus Indexed</title>
+    <meta name="description"
+        content="IIARP: International Conferences &amp; Scopus(Elsevier), Web of Science, indexed Journal Publication, Live or Pre-recorded video Conferences." />
+    <meta name="theme-color" content="#3359aa">
+
+</head>
+
+<body>
+    <div id="home">
+        <section class="custom_nav">
+            <div class=" text-center py-2 head" style="background-color:#3359aa;">
+                <h2 style='color:#fff!important;border:none; margin-bottom:8px;'><u><b>International Institute of
+                            Academic Research & Publications</b></u></h2>
+            </div>
+            <nav class="navbar navbar-expand-md bg-light navbar-light py-2 ">
+                <!-- Brand -->
+                <a class="navbar-brand" href="#">
+                    <img src="../images\logo.png" alt="Logo" style="width:120px;">
+                </a>
+
+                <!-- Toggler/collapsibe Button -->
+                <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#collapsibleNavbar">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <!-- Navbar links -->
+                <div class="collapse navbar-collapse" id="collapsibleNavbar">
+                    <ul class="navbar-nav ml-auto">
+                        <li class="nav-item ml-4">
+                            <a class="nav-link" href="#home">Home </a>
+                        </li>
+                        <li class="nav-item  ml-4">
+                            <a class="nav-link" href="#overview">Overview </a>
+                        </li>
+                        <li class="nav-item  ml-4">
+                            <a class="nav-link" href="#call_for_papers">Call for Papers </a>
+                        </li>
+
+                        <li class="nav-item  ml-4">
+                            <a class="nav-link" href="#guidelines">Guidelines </a>
+                        </li>
+                        <li class="nav-item  ml-4">
+                            <a class="nav-link" href="#registration">Registration </a>
+                        </li>
+                        <li class="nav-item  ml-4">
+                            <a class="nav-link" href="#venue">Venue & Schedule </a>
+                        </li>
+                        <li class="nav-item  ml-4 mr-3">
+                            <a class="nav-link" href="#committee">Committee </a>
+                        </li>
+
+                        <li class="nav-item  ml-4 mr-3">
+                            <a class="nav-link" href="#contact">Contact </a>
+                        </li>
+                    </ul>
+                </div>
+            </nav>
+        </section>
+        <nav class="mobile-view">
+            <div class="navbar">
+                <a href="#home" class="active"><i class="fas fa-home"></i><br><span>Home</span></a>
+                <a href="#call_for_papers"><i class="fa fa-file"></i><br><span>CFP</span></a>
+                <a href="#guidelines"><i class="fas fa-info-circle"></i><br><span>Guide</span></a>
+                <a href="#registration"><i class="fas fa-id-card"></i><br><span>Reg.</span></a>
+            </div>
+        </nav>
+
+        <style>
+            * {
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+                font-family: 'Montserrat', sans-serif;
+                scroll-behavior: smooth;
+            }
+
+            .custom_nav {
+                position: fixed;
+                width: 100vw;
+                z-index: 99999999;
+            }
+
+            #collapsibleNavbar .nav-link {
+                color: #000 !important;
+            }
+
+            .imp_dates p {
+                margin-bottom: 2rem;
+                padding: 10px;
+            }
+
+            p,
+            li {
+                text-align: justify;
+            }
+
+            .third_section {
+                margin-top: 5px;
+                margin-bottom: 50px;
+                background-color: aqua;
+                border-radius: 30px;
+            }
+
+            h2 {
+                border-bottom: 2px solid rgb(83, 25, 241);
+                margin-bottom: 25px;
+            }
+
+            .speakers {
+                padding: 20px;
+                background-color: aqua;
+            }
+
+            .mobile-view {
+                display: none;
+            }
+
+            @media(max-width:767px) {
+                .centered {
+                    font-size: 15px;
+                }
+
+                .mobile-view {
+                    display: inline;
+                }
+
+                .mobile-view .navbar {
+                    overflow: hidden;
+                    background-color: #000;
+                    position: fixed;
+                    bottom: 0;
+                    width: 100%;
+                    z-index: 1 !important;
+                }
+
+                .mobile-view .navbar a {
+                    float: left;
+                    display: block;
+                    color: #f2f2f2;
+                    text-align: center;
+                    padding: 8px 10px;
+                    text-decoration: none;
+                    font-size: 17px;
+                }
+
+                .mobile-view .navbar a:hover {
+                    background: #f1f1f1;
+                    color: black;
+                }
+
+                .mobile-view .navbar a.active {
+                    background-color: #3359aa;
+                    color: white;
+                }
+
+                .custom_nav {
+                    position: relative;
+                }
+            }
+
+            @media(max-width:767px) {
+                .head h2 {
+                    font-size: 0.5rem;
+                    ;
+                }
+            }
+        </style>
+        <section id="main-slider" class="no-margin">
+            <div class="carousel slide">
+                <div class="carousel-inner">
+
+                    <div class="item active" style="background-image: url(../bg1.jpg);height:70vh;">
+                        <!-----height adjustment--->
+                        <div class="container">
+                            <div class="row">
+                                <div class="col-md-7">
+                                    <div class="carousel-content">
+                                        <h1 class="animation animated-item-1">Help Finding Information Online</h1>
+                                        <div class="animation animated-item-2">
+                                            Every new computer that’s brought home from the store has an operating
+                                            system
+                                            installed onto it.
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+
+
+                </div>
+                <!--/.carousel-inner-->
+            </div>
+
+        </section>
+    </div>
+    <section class="body" id="overview">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8">
+                    <h2>Overview</h2>
+                    <p class="text-justify">International Conference on Coronavirus & Society which will be held on 11th
+                        July, 2021. will bring together academicians, professionals, business practitioners from various
+                        social sciences and business-related fields from worldwide to share their ideas, authentic
+                        research results, and practical experiences. This conference will also become a platform for
+                        academicians and
+                        professionals from multi-disciplinary interests to meet and interact with members inside and
+                        outside their particular disciplines.
+                        Abstract submission is now open and the deadline of submission is 2359hrs, June 10, 2021. The
+                        Scientific Committee will review all abstracts. The Committee reserves the right to select the
+                        abstracts relevant to the sessions and decide on the final presentation form.
+                        If your abstract has been accepted, and you presented the work at IIARP Conference (including
+                        Virtual Presentations), you are encouraged to send full-manuscript for journal publication after
+                        the conference. Please note that works published in the Conference Proceedings cannot be
+                        considered for publication in International Journals.
+                    </p>
+                    <h4>CONFERENCE WILL BE DONE ONLINE VIA ZOOM.</h4>
+                    <p>All IIARP Conferences offer both Live-Stream Presentation and
+                        pre-recorded Virtual Presentation
+                        options for those unable to attend the Live Session.</p>
+                </div>
+                <div class="col-lg-4 imp_dates">
+                    <h2>Important Dates</h2>
+                    <p>Submission Closes: June 10, 2021</p>
+                    <p>Acceptance Notice: On a Rolling Basis</p>
+                    <p>Registration Deadline: June 20, 2021</p>
+                    <p>Conference program: June 30, 2021</p>
+                    <p>*Submission of Full papers: July 20, 2021</p>
+                    <p>Conference sessions: July 11, 2021</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <h2>Important:</h2>
+                    <h4>You are requested to choose any one option:</h4>
+                    <div class="content ml-5">
+                        <ul>
+                            <li>Author can directly present paper through Video Conferencing (ZOOM/Skype).</li>
+                            <li>Author(s), those who fail to attend the conference can send the Pre-recorded Video
+                                presentation to info[at]iiarp.org</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-12">
+                    <h4>Conference Highlights:</h4>
+                    <div class="content ml-5">
+                        <ul>
+                            <li>Be a part of an amazing attendee engagement just like Face-to-Face Conferences and
+                                maximize virtual Networking Opportunities and Community Building.</li>
+                            <li>Present and share your research work via the online platform and Listen to the
+                                presentations and join the Q&A Session.</li>
+                            <li>All the accepted and registered papers will be published in the conference abstract
+                                proceedings and full papers will be published in your chosen journal.</li>
+                            <li>Best Paper Award for Research papers from each technical session.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="fourth_section" id="call_for_papers">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <h2 class="text-center">Call for Abstract/Papers</h2>
+                    <p>Academicians, industry practitioners, research scholars and students are invited to contribute
+                        original research papers (both empirical and conceptual) and case studies on any of the
+                        following areas. The topics given are just suggestive in nature. You may feel free to submit
+                        manuscripts on related topics in your area of specialization.</p>
+                    <p>Abstracts should only be submitted online. ABSTRACTS SUBMITTED BY EMAIL WILL NOT BE ACCEPTED.</p>
+                    <p>Online Abstract Submission : <a href="https://iiarp.org/paper-submission/"
+                            target="_blank"><b>Click Here</b></a></p>
+                    <p>Sample Abstract Format: <a href="#">Click Here (link)</a></p>
+                    <p>Sample Full paper Format: <a href="#">Click Here (link)</a>
+                    </p>
+                    <p>The Organizing Committee welcomes Abstracts from a wide variety of interdisciplinary and
+                        theoretical perspectives, and submissions are organized into the streams and sub streams listed
+                        below:</p>
+                    <h6><b>Conference Tracks:</b></h6>
+                    <p>Banking and finance, Business communication, E-Commerce and Entrepreneurship, Finance, Economics,
+                        and Hedge Funds, Financial and Management Accounting, Human Capital, Creativity & Innovation,
+                        Managing Risk, Corporate Social Responsibility, Marketing Management, Supply Chain Management,
+                        Contemporary Issue in Economics, Economic Development and Policy, Foreign Exchange,
+                        International Economics & Development, Macroeconomics, Quantitative Economics, Consumer
+                        Behavior, Corporate Finance & Governance, Hospitality & Tourism/Smart Tourism, Human Resource
+                        Management, Law, Ethics & Social Responsibility, Anthropology, Area Studies, Arts & History,
+                        Communication Studies, Corporate Governance, Cross-Cultural Studies, Geography, Information
+                        Science, Journalism, and Mass Communication, Literature, Language & Linguistics, Law, Local
+                        Government, Philosophy, Political Science, Psychology, Public Administration, Religious Studies,
+                        Sociology.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="sixth_section mt-5" id="guidelines">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <h2 class="text-center">Guidelines</h2>
+
+                    <ol class="ml-5">
+                        <li><b>Medium of conference:</b> English is the official language of the conference; the
+                            paper
+                            should be written and presented in both English.</li>
+                        <li><b>Presentation & Publication (Full paper): </b>Full paper is requested, if you are also
+                            considering publishing your paper(optional).</li>
+                        <li><b>Oral Presentation Only (Abstract): </b>If you only want to make an oral presentation
+                            without a journal publication, you can only submit an Abstract or Extended Abstract.
+                        </li>
+                        <li><b>Ethical Standards: </b>Articles submitted to the conference should report original,
+                            previously unpublished research findings, experimental or theoretical, and should not be
+                            considered for publication elsewhere. We strongly believe that ethical behaviour is the
+                            most
+                            important virtue of any academic. Consequently, any act of plagiarism is a completely
+                            inappropriate academic misconduct and cannot be tolerated.</li>
+                        <li><b>Presentation Category:</b>
+                            <ul class="ml-5">
+                                <li><b>Oral/Virtual Presentation:</b>Opportunity to do a Live Zoom Presentation at
+                                    the
+                                    Conference.</li>
+                                <li><b>E-poster Presentation: </b>Electronic poster (e-poster) presentations are
+                                    similar
+                                    to traditional poster presentations, but presented on a large computer screen.
+                                </li>
+                                <li><b>Pre-Recorded Video Presentation: </b>Authors who unable to attend the live
+                                    session opt for presenting their work in a pre-recorded audio-visual
+                                    format(.mp4)
+                                    can avail this option.</li>
+                            </ul>
+                        </li>
+                        <li><b>Submission Guidelines:</b>
+                            <ul class="ml-5">
+                                <li><b>Submission Guidelines:</b>The maximum word limit for the Abstract is 250-500
+                                    words. Abstracts must be received by the announced deadline. </li>
+                                <li><b>Full paper Submission: </b>Submit the full paper only if your Abstract has
+                                    been
+                                    officially accepted by the committee. All submitted articles should report
+                                    original,
+                                    previously unpublished research results, experimental or theoretical.</li>
+                            </ul>
+                        </li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="registration">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <h2>Registration</h2>
+                    <h6><b>Registration Guidelines</b></h6>
+                    <p>To confirm your participation in the International Conference on Economics, Business, Tourism &
+                        Social Sciences (ICEBTS-2021), please register by the registration deadline. All delegates are
+                        requested to contact <mark>info@iiarp.org</mark> to get the account detail and to make the
+                        payment.</p>
+                    <h6><b>Important Note:</b></h6>
+                    <ul class="ml-5">
+                        <li>To complete registration, make the payment and send us the payment receipt or transaction
+                            proof you received after the transaction you made along with the filled up registration form
+                            scanned copy before the last date of conference registration.
+                        </li>
+                        <li>Delegates should bear the Service Charges (if any) of the bank on the Sender’s Side with
+                            registration fees.</li>
+                        <li>Submit your Full paper for journal publication only after payment being confirmed by
+                            committee.</li>
+                        <li>Registration fees you paid are non-refundable in case of not attending the conference or
+                            withdrawing the paper.</li>
+                    </ul>
+                </div>
+                Read Terms & Conditions Carefully before registration: Click Here (link of Term & Conditions)
+            </div>
+            <div class="row">
+                <div class="col-lg-12">
+                    <h3 class="font-weight-bold mt-5">Conference Registration Fee: 80 USD <br><br>
+                        Listener/Co-Author Fee: 30 USD</h3><br>
+                    <h6>Note: <i>The journal publication fee is optional, provided by the Acceptance Letter.</i></h6>
+                    <br>
+                    <p>Benefits of Attending</p>
+                    <ul class="ml-5">
+                        <li>Easy submission of the manuscript as well as monitoring your conference & publication
+                            status.</li>
+                        <li>E-Conference Abstract Proceeding & E-Certificate of International Conference.</li>
+                        <li>All accepted PAPERS have opportunity to be published in reputable international journal
+                            indexed by SCOPUS (Elsevier), Web of Science™ Core Collection, ESCI, SSCI/SCIE, Copernicus,
+                            DOAJ, EBSCO, Google Scholar, etc. *Terms and Conditions applied (selected by Scientific
+                            Editorial and Reviewer Committee).</li>
+                        <li>Ethical and reliable scientific process of double-blind review (participants will receive
+                            result of their review including plagiarism and content check).</li>
+                        <li>Ethical and reliable scientific process of double-blind review (participants will receive
+                            result of their review including plagiarism and content check).</li>
+                        <li>Selected participants will be invited for several scientific projects (such as joint paper
+                            writing, keynote speaker, workshop coach, reviewer, scientific committee etc.)</li>
+                    </ul>
+                    <h6><b>Note:</b></h6>
+                    <ul class="ml-5">
+                        <li>Your acceptance will be cancelled and the publication will be placed on hold if it is not
+                            made with full payment.</li>
+                        <li>Publication of full papers will be recommended but are not guaranteed to be published in
+                            the journals (depend on paper quality and under editor review process)</li>
+                        <li>The registration fee received by IIARP is non-refundable. Payed amount can be used as a
+                            stored credit for any of our upcoming conferences.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-12">
+                <h2>Venue & Schedule</h2>
+                <h5>Contact Person: <b>Dr. Shakir Ullah </b><br>
+                    Address: ZOOM Conference hosted from Langkawi, Malaysia <br>
+                    WhatsApp: +91-7338977930 <br>
+                    Email: iiarpvirtualconf@outlook.com <br>
+                </h5>
+                <p>Presenters who will not be able to perform a live presentation via Zoom must prepare a
+                    pre-recorded video presentation.</p>
+                <ul class="ml-5">
+                    <li>There are many video conferencing software applications to quickly record a presentation. In
+                        this method, you can show your face via webcam (if you’d like) and display your slides as
+                        you talk. You can use any meeting software (Zoom/Skype) as long as you have a good recording
+                        quality and your final file is in MP4 format. Zoom Recording Demo- Click Here
+                        (https://support.zoom.us/hc/en-us/articles/201362473-Local-Recording)</li>
+                    <li>OR You can also use the two-step method: Create a Voice Over PowerPoint and convert to MP4
+                        video.</li>
+                </ul>
+
+                <b>Tentative Conference Program</b><br>
+                These programs are subject to change. Final conference program will be sent to all participants 10 days
+                before the conference.
+                <table class="table table-bordered">
+                    <thead>
+                        <tr class="table-primary">
+                            <th>Time</th>
+                            <th>Programe</th>
+
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>08:50 AM - 09:00 AM</td>
+                            <td>Participant Login and Join the Virtual Conference</td>
+                        </tr>
+                        <tr>
+                            <td>09:00 AM - 09:25 AM</td>
+                            <td>Welcome</td>
+                        </tr>
+                        <tr>
+                            <td>09:25 AM- 09:30 AM</td>
+                            <td>IIARP Introduction</td>
+                        </tr>
+                        <tr>
+                            <td>09:30 AM - 12:30 PM</td>
+                            <td>Online Presentation Session 1</td>
+                        </tr>
+
+                        <tr>
+                            <td>13:45 PM - 15:30 PM</td>
+                            <td>Online Presentation Session 2</td>
+                        </tr>
+                        <tr>
+                            <td>15:30 PM - 16:00 PM</td>
+                            <td>Open Research Discussion</td>
+                        </tr>
+                        <tr>
+                            <td>16:00 PM - 16:30 PM</td>
+                            <td>Testimonial and Closing</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+
+        </div>
+    </div>
+    </section>
+
+    <section id="committee">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <h2>Chair & Committee</h2>
+                    <h6><b>Conference Chairs</b></h6>
+                    <ul class="ml-5">
+                        <li>Dr. Galina Berjozkina, City Unity College Nicosia, Cyprus </li>
+                        <li>Prof. Yuriy Yu Shvets, Financial University under The Government of Russian Federation</li>
+                    </ul>
+                    <h6><b>Conference Committee</b></h6>
+                    <ul class="ml-5">
+                        <li>Dr. Moo Sung Kim College of Business, Zayed University, Dubai UAE</li>
+                        <li>Dr. Mahboubeh Taghizadeh, Iran University of Science and Technology, Iran</li>
+                        <li>Prof.(Dr.)Wen-Lin Yang, Dean, National University of Tainan, Taiwan</li>
+                        <li>Dr. Pankaj Thakur, Assistant Professor, Arba Minch University, Arba Minch, Ethiopia</li>
+                        <li>Dr. Hoang Anh Tuan, Vice Dean, Ho Chi Minh city University of Transport, Vietnam</li>
+                        <li>Dr. Dodo Yakub Aminu, Senior lecturer, University Sains Islam Malaysia</li>
+                        <li>Dr. Sunny Joseph, HOD, Dept. of Mathematics, K. E. College, Kottayam, Kerala, India</li>
+                        <li>Dr. Dipti Patra, Associate Professor, National Institute of Technology, India</li>
+                        <li>Dr. Mohd Helmy Abd Wahab, Universiti Tun Hussein Onn Malaysia</li>
+                        <li>Dr. Poonam Vyas, J K Lakshmipat University, Jaipur, Rajasthan, India</li>
+                        <li>Dr. Ahmed A. Elngar, Assistant Professor, Beni-Suef University, Egypt</li>
+                        <li>Dr. Ahmad R. AlBattat, Senior Lecturer, Management and Science University, Shah Alam,
+                            Malaysia
+                        </li>
+                        <li>Dr. Arunachalam Kalirajan, Senior Lecturer,DMI St. Eugene University, Zambia</li>
+                        <li>Dr. Yagyanath Rimal, Lecturer, School of Engineering, Pokhara University, Nepal</li>
+                        <li>Dr. Choen Krainara, Office of the National Economic & Social Development Board, Bangkok,
+                            Thailand</li>
+                        <li>Dr. Nihar Ranjan Mishra, Asst. Professor, Social Anthropology, NIT, India</li>
+                        <li>Dr. Nihar Ranjan Mishra, Asst. Professor, Social Anthropology, NIT, India</li>
+                        <li>Prof. Saber Mohamed Abd-Allah, Chairman, Reproductive Biology & Genetics Society, Singapore
+                        </li>
+                        <li>Prof.(Dr.) Mwafaq M. Dandan, Aljouf University, Kingdom of Saudi Arabia</li>
+                        <li>Dr. Hussein Hussein Zidan, Assistant Professor, Directorate General of Diyala, Baqubah, Iraq
+                        </li>
+                        <li>Prof.(Dr.)Basim Alhadidi, Albalqa' Applied University, Jordan</li>
+                        <li>Prof.(Dr.)Ashraf M. A. Ahmad, Princess Sumya University for Technology, Amman</li>
+                        <li>Prof.(Dr.)Raymond Kosala, The Loseph Wibowo Center for Advanced Learning, Jakarta, Indonesia
+                        </li>
+                        <li>Dr. Vikash Kumar, Utkal University, Odisha, India</li>
+                        <li>Dr. Aliyu Ahmad Warra, Centre for Entrepreneurial Development, Federal University, Gusau,
+                            Nigeria</li>
+                        <li>Dr. R Nandhini, Assistant Professor and Head, Anna University, Tamil Nadu, India</li>
+                        <li>Dr. Srishti Umekar, Assistant Professor, AISECT University Bhopal, India</li>
+                        <li>Dr. Md. Mamun Habib, School of Quantitative Sciences, Universiti Utara Malaysia, UUM</li>
+                        <li>Johnnie Jada Lim, San Sebastian College Recolletos De Cavite, Cavite City, Philippines</li>
+                        <li>Dr. Mumtaz Alam, Fiji National University, Republic of Fiji.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="contact">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <h2 class="text-center">Contact us</h2>
+                    <p><b>Conference Secretary</b></p>
+                    <p>IIARP Conference & Publications</p>
+                    <p>Email: info@iiarp.org</p>
+                    <p>WhatsApp: +91-7338977930</p><br><br>
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+<!-- jQuery library -->
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+
+<!-- Popper JS -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+
+<!-- Latest compiled JavaScript -->
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+
+</html>
